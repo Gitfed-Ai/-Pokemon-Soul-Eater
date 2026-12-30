@@ -14,6 +14,10 @@ Pokémon Soul Eater is route stop 3 in Pokemon MuseAi Community by Git-FED. New 
 
 ![Pokémon Soul Eater cover](assets/cover.svg)
 
+## Gallery
+
+![Pokémon Soul Eater gallery card](assets/gallery.svg)
+
 Patch-only when available. Bring your own clean game copy. No ROM is hosted or included in this repository.
 
 ## Release
